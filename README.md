@@ -9,8 +9,8 @@ This section describes how to build the firmware for LinkIt Smart 7688 and LinkI
 
 
 ### Host environment
-The following operations are performed under a Ubuntu LTS 14.04.3 environment. For a Windows or a Mac OS X host computer, you can install a VM for having the same environment:
-* Download Ubuntu 14.04.3 LTS image from [http://www.ubuntu.com](http://www.ubuntu.com)
+The following operations are performed under a Ubuntu LTS 22.04 environment. For a Windows or a Mac OS X host computer, you can install a VM for having the same environment:
+* Download Ubuntu 22.04 LTS image from [http://www.ubuntu.com](http://www.ubuntu.com)
 * Install this image with VirtualBox (http://virtualbox.org) on the host machine. 50GB disk space reserved for the VM is recommanded
 
 
@@ -19,12 +19,12 @@ In the Ubuntu system, open the *Terminal* application and type the following com
 
 1. Install prerequisite packages for building the firmware:
     ```
-    $ sudo apt-get install git g++ make libncurses5-dev subversion libssl-dev gawk libxml-parser-perl unzip wget python xz-utils
+    $ sudo apt-get install git g++ make libncurses5-dev subversion libssl-dev gawk libxml-parser-perl unzip wget python3 xz-utils
     ```
 
-2. Download OpenWrt CC source codes:
+2. Download OpenWrt source codes:
     ```
-    $ git clone git://git.openwrt.org/15.05/openwrt.git
+    $ git clone git://git.openwrt.org/openwrt.git -b v24.10.3
     ```
     
 3. Prepare the default configuration file for feeds:
